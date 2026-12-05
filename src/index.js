@@ -38,7 +38,7 @@ server.setRequestHandler(CallToolRequestSchema, async (req) => {
     const tool = TOOLS.find((t) => t.name === req.params.name);
     if (!tool) return { isError: true, content: [{ type: 'text', text: `Unknown tool: ${req.params.name}` }] };
     if (!TOKEN) {
-        return { isError: true, content: [{ type: 'text', text: 'Set APIFY_TOKEN in the MCP server environment. Get a free token at https://console.apify.com/settings/integrations — the Actor run is billed to that account.' }] };
+        return { isError: true, content: [{ type: 'text', text: 'Set APIFY_TOKEN in the MCP server environment. Get a free token at https://console.apify.com/settings/integrations?fpr=wmeplu — the Actor run is billed to that account.' }] };
     }
     const url = `https://api.apify.com/v2/acts/${tool.actor}/run-sync-get-dataset-items`
         + `?token=${encodeURIComponent(TOKEN)}&timeout=${TIMEOUT_S}&limit=${MAX_ROWS}&clean=true`;

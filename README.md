@@ -1,3 +1,5 @@
+> *Disclosure: links to Apify on this page are affiliate links. If you sign up through them, I earn a commission at no extra cost to you. I also build and sell the Actors listed here.*
+
 # Lergassy agent tools — one MCP server for 30 Apify Actors
 
 Flight prices, hotel reviews, Threads and LinkedIn, Shopee, Lazada, Tokopedia, 1688 and Mercado
@@ -12,7 +14,7 @@ own console.
 
 ## Install
 
-Get a token at [console.apify.com → Integrations](https://console.apify.com/settings/integrations).
+Get a token at [console.apify.com → Integrations](https://console.apify.com/settings/integrations?fpr=wmeplu).
 The free plan includes monthly usage credit, so you can try every tool here without paying anything.
 
 ### Claude Desktop / Claude Code
@@ -115,7 +117,7 @@ arguments always match what the Actor really accepts.
 
 ## Who makes these
 
-[lergassy](https://apify.com/lergassy) and [BlueskyScraper](https://apify.com/blueskyscraper) on the
+[lergassy](https://apify.com/lergassy?fpr=wmeplu) and [BlueskyScraper](https://apify.com/blueskyscraper?fpr=wmeplu) on the
 Apify Store — 211 public Actors, fixed on the day a buyer reports a problem. Found a bug? Open an
 issue here or leave a review on the Actor's store page.
 
